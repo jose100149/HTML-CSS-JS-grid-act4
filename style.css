@@ -51,11 +51,6 @@ body {
    Row 3: "card4 card5 card6"
    Row 4: "footer footer footer"
 */
-   grid-template-areas:
-      "header header header"
-      "card1 card2 card3"
-      "card4 card5 card6"
-      "footer footer footer";
 
 /* DIRECTION 6: Add padding of 25px to .container */
 
