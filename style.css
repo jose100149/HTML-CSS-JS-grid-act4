@@ -29,9 +29,8 @@ body {
     max-width: 1200px;
     margin: 0 auto;
     border-radius: 15px;
-    box-shadow: 0 20px 60px 
-    color: rgba(0,0,0,0.3);
-   grid-template-collumns: repeat(3,1fr);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+   grid-template-columns: repeat(3,1fr);
    grid-template-rows: auto repeat(2, 400px) auto;
    gap: 20px;
    padding: 25px;
@@ -52,7 +51,11 @@ body {
    Row 3: "card4 card5 card6"
    Row 4: "footer footer footer"
 */
-
+   grid-template-areas:
+      "header header header"
+      "card1 card2 card3"
+      "card4 card5 card6"
+      "footer footer footer";
 
 /* DIRECTION 6: Add padding of 25px to .container */
 
@@ -103,14 +106,11 @@ transform: scale(1.05);
 }
 
 /* DIRECTION 12: Set all img elements width to 100% and height to 70% */
-img {
-width: 100%;
-height: 70%;
-}
-
 /* DIRECTION 13: Add object-fit: cover to img elements */
 img {
-object-fit: cover;
+   width: 100%;
+   height: 70%;
+   object-fit: cover;
 }
 
 /* DIRECTION 14: Set .photo-info padding to 15px */
@@ -183,5 +183,5 @@ height: 220px;
 
 /* DIRECTION 24: Set .footer p font-size to 1.1em */
 .footer p {
-font-size: 1.1em
+   font-size: 1.1em;
 }
